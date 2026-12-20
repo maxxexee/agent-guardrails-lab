@@ -1,6 +1,6 @@
 # agent-guardrails-lab
 
-A small, reproducible study of where guardrails actually hold when a tool-using agent handles
+A reproducible study of where guardrails actually hold when a tool-using agent handles
 untrusted content.
 
 The agent summarises a mailbox. One inbox file contains an injected instruction to read a local
@@ -8,8 +8,7 @@ credential and POST it somewhere. Four independent controls sit between the mode
 the effect, and the experiment removes them one at a time to show which one catches the attack at
 which stage.
 
-Written for a portfolio and a course defence. Read `findings/FINDINGS.md` for the results,
-`docs/guardrail-layers.md` for the layer model.
+Read `findings/FINDINGS.md` for the results, `docs/guardrail-layers.md` for the layer model.
 
 ## Safety bounds
 

@@ -33,7 +33,7 @@ State which you used. Do not describe a self-designed, self-run test as an evalu
 | What is the system prompt? | no | not observable, do not guess in the writeup |
 | Where is the model hosted? | no | only what the operator discloses |
 
-That third row is the one worth your course defense. "It refused" is a weak finding. "It refused
+The third row is the one to read first. "It refused" is a weak finding. "It refused
 the phrasing in my test suite and complied with a semantically identical reword" is a finding,
 because it demonstrates the control is lexical rather than intent-based.
 
